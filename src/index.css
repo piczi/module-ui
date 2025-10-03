@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+  height: 100dvh;
+}
+
+/* 全屏 Modal 去边距&占满屏幕 */
+.fullscreen-modal .ant-modal-wrap {
+  inset: 0 !important;
+}
+.fullscreen-modal .ant-modal {
+  top: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.fullscreen-modal .ant-modal-content {
+  height: 100dvh;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+.fullscreen-modal .ant-modal-body {
+  height: 100%;
+  padding: 0 !important;
+}
